@@ -1,0 +1,130 @@
+/* =================================
+   Pengaturan Dasar & Background Keren
+   =================================
+*/
+body {
+    font-family: 'Arial', sans-serif; /* Font yang bersih */
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: center; /* Memposisikan konten di tengah horizontal */
+    align-items: center; /* Memposisikan konten di tengah vertikal */
+    min-height: 100vh; /* Memastikan body mengisi seluruh ketinggian viewport */
+    background: linear-gradient(135deg, #1f4068, #162447); /* Background gradient modern */
+    color: #fff; /* Warna teks default putih */
+}
+
+/* =================================
+   Kontainer dan Formulir Login
+   =================================
+*/
+.login-container {
+    background: rgba(255, 255, 255, 0.1); /* Background transparan */
+    padding: 40px;
+    border-radius: 20px; /* Sudut melengkung */
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.5); /* Bayangan yang menonjol */
+    backdrop-filter: blur(10px); /* Efek blur/kaca buram - sangat keren! */
+    width: 100%;
+    max-width: 400px; /* Lebar maksimum untuk desktop */
+    border: 1px solid rgba(255, 255, 255, 0.2); /* Garis batas halus */
+}
+
+.login-form h2 {
+    text-align: center;
+    margin-bottom: 30px;
+    color: #ffc107; /* Warna aksen kuning/emas */
+    font-size: 1.8em;
+}
+
+/* =================================
+   Grup Input
+   =================================
+*/
+.input-group {
+    margin-bottom: 20px;
+}
+
+.input-group label {
+    display: block;
+    margin-bottom: 8px;
+    font-weight: bold;
+    font-size: 0.9em;
+    color: #f1f1f1;
+}
+
+.input-group input {
+    width: 100%;
+    padding: 12px 15px;
+    border: none;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.9); /* Input lebih solid */
+    color: #333;
+    font-size: 1em;
+    transition: background 0.3s, box-shadow 0.3s;
+    box-sizing: border-box; /* Penting agar padding tidak menambah lebar */
+}
+
+.input-group input:focus {
+    outline: none;
+    background: #fff;
+    box-shadow: 0 0 0 3px #ffc107; /* Fokus dengan aksen warna keren */
+}
+
+/* =================================
+   Tombol Login
+   =================================
+*/
+.btn-login {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ffc107; /* Warna tombol utama */
+    color: #162447;
+    font-weight: bold;
+    font-size: 1.1em;
+    cursor: pointer;
+    margin-top: 15px;
+    transition: background-color 0.3s, transform 0.2s;
+}
+
+.btn-login:hover {
+    background-color: #e0a800; /* Sedikit lebih gelap saat di-hover */
+    transform: translateY(-2px); /* Efek sedikit terangkat */
+}
+
+/* =================================
+   Tautan Lupa Kata Sandi
+   =================================
+*/
+.forgot-password {
+    text-align: center;
+    margin-top: 20px;
+    font-size: 0.9em;
+}
+
+.forgot-password a {
+    color: #ffc107; /* Warna aksen */
+    text-decoration: none;
+    transition: color 0.3s;
+}
+
+.forgot-password a:hover {
+    color: #fff;
+    text-decoration: underline;
+}
+
+/* =================================
+   Responsif (untuk layar kecil)
+   =================================
+*/
+@media (max-width: 600px) {
+    .login-container {
+        margin: 20px;
+        padding: 30px 25px; /* Padding lebih kecil pada layar sempit */
+    }
+
+    .login-form h2 {
+        font-size: 1.5em;
+    }
+}
