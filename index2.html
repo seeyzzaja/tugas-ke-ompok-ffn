@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Portofolio Kelompok - 3 Orang</title>
+  <style>
+    :root{
+      --accent:#2563eb;
+      --muted:#6b7280;
+      --card-bg:#ffffff;
+      --page-bg:#f3f4f6;
+      --glass: rgba(255,255,255,0.6);
+      font-family: Inter, system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;background:var(--page-bg);color:#0f172a;line-height:1.5}
+    .container{max-width:1100px;margin:36px auto;padding:20px}
+
+    header{display:flex;align-items:center;justify-content:space-between;gap:16px}
+    .brand{display:flex;align-items:center;gap:14px}
+    .logo{width:64px;height:64px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#7c3aed);display:flex;align-items:center;justify-content:center;color:white;font-weight:700}
+    h1{font-size:20px;margin:0}
+    p.lead{color:var(--muted);margin:4px 0 0}
+
+    nav a{margin-left:12px;color:var(--accent);text-decoration:none;font-weight:600}
+
+    .hero{display:grid;grid-template-columns:1fr 340px;gap:20px;margin-top:26px}
+    .hero-card{background:var(--card-bg);padding:22px;border-radius:12px;box-shadow:0 6px 20px rgba(2,6,23,0.06)}
+    .intro h2{margin:0 0 8px}
+    .intro p{color:var(--muted)}
+
+    /* Team cards */
+    .team{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:16px;margin-top:18px}
+    .member{background:var(--card-bg);padding:18px;border-radius:12px;display:flex;gap:12px;align-items:flex-start;box-shadow:0 6px 18px rgba(2,6,23,0.06)}
+    .avatar{width:72px;height:72px;border-radius:10px;background:linear-gradient(135deg,#e2e8f0,#c7d2fe);display:flex;align-items:center;justify-content:center;font-weight:700;color:#0f172a}
+    .meta h3{margin:0;font-size:16px}
+    .meta small{color:var(--muted)}
+    .tags{margin-top:10px}
+    .tag{display:inline-block;padding:6px 8px;border-radius:999px;background:#eef2ff;color:#3730a3;font-size:12px;margin-right:6px}
+
+    /* Projects */
+    .projects{display:grid;gap:12px;margin-top:18px}
+    .project{background:var(--card-bg);padding:14px;border-radius:10px;box-shadow:0 6px 14px rgba(2,6,23,0.04)}
+    .project h4{margin:0 0 6px}
+    .project p{color:var(--muted);margin:0}
+
+    footer{margin-top:26px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* Responsive */
+    @media (max-width:880px){
+      .hero{grid-template-columns:1fr}
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <div class="brand">
+        <div class="logo">K3</div>
+        <div>
+          <h1>Portofolio Kelompok 3</h1>
+          <p class="lead">Proyek kolaborasi — ringkasan anggota, peran, dan hasil kerja</p>
+        </div>
+      </div>
+      <nav>
+        <a href="#team">Tim</a>
+        <a href="#projects">Proyek</a>
+        <a href="#contact">Kontak</a>
+      </nav>
+    </header>
+
+    <section class="hero">
+      <div class="hero-card intro">
+        <h2>Tentang Proyek</h2>
+        <p>Ini adalah template portofolio untuk kelompok beranggotakan 3 orang. Gunakan halaman ini untuk menampilkan peran tiap anggota, deskripsi tugas, teknologi yang digunakan, dan hasil akhir (link atau screenshot).</p>
+
+        <div style="margin-top:18px">
+          <h3>Ringkasan Singkat</h3>
+          <ul>
+            <li>Nama Proyek: Sistem Informasi Contoh</li>
+            <li>Durasi: 4 minggu</li>
+            <li>Peran: Frontend, Backend, UI/UX & Dokumentasi</li>
+          </ul>
+        </div>
+      </div>
+
+      <aside class="hero-card">
+        <h3>Team Snapshot</h3>
+        <p class="lead">3 anggota — kolaborasi lintas fungsi</p>
+        <div style="margin-top:12px;display:flex;flex-direction:column;gap:8px">
+          <div style="display:flex;gap:12px;align-items:center">
+            <div style="width:44px;height:44px;border-radius:8px;background:#eef2ff;display:flex;align-items:center;justify-content:center;font-weight:700">A</div>
+            <div>
+              <div style="font-weight:700">Anggota A</div>
+              <small style="color:var(--muted)">Frontend Developer</small>
+            </div>
+          </div>
+          <div style="display:flex;gap:12px;align-items:center">
+            <div style="width:44px;height:44px;border-radius:8px;background:#ffedd5;display:flex;align-items:center;justify-content:center;font-weight:700">B</div>
+            <div>
+              <div style="font-weight:700">Anggota B</div>
+              <small style="color:var(--muted)">Backend Developer</small>
+            </div>
+          </div>
+          <div style="display:flex;gap:12px;align-items:center">
+            <div style="width:44px;height:44px;border-radius:8px;background:#dcfce7;display:flex;align-items:center;justify-content:center;font-weight:700">C</div>
+            <div>
+              <div style="font-weight:700">Anggota C</div>
+              <small style="color:var(--muted)">UI/UX & Dokumentasi</small>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </section>
+
+    <section id="team">
+      <h2 style="margin-top:26px">Tim</h2>
+      <div class="team">
+        <!-- Member 1 -->
+        <article class="member">
+          <div class="avatar">A</div>
+          <div class="meta">
+            <h3>Anggota A <small>— Frontend</small></h3>
+            <p style="color:var(--muted);margin:6px 0 0">Bertanggung jawab membuat tampilan antarmuka, implementasi HTML/CSS, dan interaksi klien.</p>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Member 2 -->
+        <article class="member">
+          <div class="avatar">B</div>
+          <div class="meta">
+            <h3>Anggota B <small>— Backend</small></h3>
+            <p style="color:var(--muted);margin:6px 0 0">Menangani logika server, database, endpoint API, dan integrasi dengan frontend.</p>
+            <div class="tags">
+              <span class="tag">Node.js</span>
+              <span class="tag">Express</span>
+              <span class="tag">MongoDB</span>
+            </div>
+          </div>
+        </article>
+
+        <!-- Member 3 -->
+        <article class="member">
+          <div class="avatar">C</div>
+          <div class="meta">
+            <h3>Anggota C <small>— UI/UX & Dokumentasi</small></h3>
+            <p style="color:var(--muted);margin:6px 0 0">Merancang prototype, wireframe, user testing, serta menyusun dokumentasi proyek dan README.</p>
+            <div class="tags">
+              <span class="tag">Figma</span>
+              <span class="tag">UX Research</span>
+              <span class="tag">Docs</span>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="projects" class="projects">
+      <h2 style="margin-top:26px">Proyek & Hasil Kerja</h2>
+
+      <article class="project">
+        <h4>1) Website Informasi — Satu Halaman</h4>
+        <p>Deskripsi: Website landing page responsif yang menampilkan informasi produk, tim, dan kontak. Peran: Frontend (A), Backend (B), UI/UX & Dokumentasi (C). Link: <em>(masukkan link deploy atau repo)</em></p>
+      </article>
+
+      <article class="project">
+        <h4>2) API Pengelolaan Data</h4>
+        <p>Deskripsi: RESTful API untuk operasi CRUD data pengguna dan konten. Teknologi: Node.js, Express, MongoDB. Note: Sertakan endpoint utama dan cara menjalankan di README.</p>
+      </article>
+
+      <article class="project">
+        <h4>3) Prototype Figma</h4>
+        <p>Deskripsi: Prototype interaktif untuk alur pendaftaran dan dashboard. Catatan: lampirkan link prototype dan ringkasan hasil user testing.</p>
+      </article>
+    </section>
+
+    <section id="contact">
+      <h2 style="margin-top:26px">Kontak</h2>
+      <div class="hero-card" style="display:flex;flex-direction:column;gap:8px">
+        <p>Penanggung jawab kontak proyek:</p>
+        <p style="margin:0"><strong>Anggota A</strong> — <a href="mailto:anggotaA@example.com">anggotaA@example.com</a></p>
+        <p style="margin:0"><strong>Anggota B</strong> — <a href="mailto:anggotaB@example.com">anggotaB@example.com</a></p>
+        <p style="margin:0"><strong>Anggota C</strong> — <a href="mailto:anggotaC@example.com">anggotaC@example.com</a></p>
+      </div>
+    </section>
+
+    <footer>
+      &copy; 2025 Portofolio Kelompok 3 — Buat sesuai kebutuhan, ganti nama/isi/tautan sesuai proyek nyata.
+    </footer>
+  </div>
+</body>
+</html>
